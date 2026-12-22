@@ -1,0 +1,5 @@
+body { font-family: Arial, sans-serif; background: #eef3f8; text-align: center; }
+main { max-width: 340px; margin: 40px auto; padding: 20px; background: #fff; border: 1px solid #16405f; border-radius: 10px; }
+input { display: block; width: 90%; margin: 10px auto; padding: 8px; }
+button { margin: 4px; padding: 8px 12px; background: #16405f; color: #fff; border: 0; border-radius: 4px; cursor: pointer; }
+#result { font-size: 1.3em; font-weight: bold; }

@@ -1,0 +1,9 @@
+html { scroll-behavior: smooth; }
+body { margin: 0; font-family: "Trebuchet MS", sans-serif; line-height: 1.6; background: #f4f7f6; color: #17302b; }
+nav { position: sticky; top: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; padding: 12px; background: #12463b; }
+nav a { color: #fff; text-decoration: none; }
+nav a:hover { color: #ffd166; }
+header { text-align: center; padding: 40px 20px; background: #d5ebe4; }
+header img { width: 160px; height: 160px; object-fit: cover; border-radius: 50%; border: 5px solid #12463b; }
+section { max-width: 700px; margin: 24px auto; padding: 10px 24px; background: #fff; border-left: 6px solid #12463b; scroll-margin-top: 90px; }
+button { padding: 10px 20px; border: 0; border-radius: 20px; background: #12463b; color: #fff; cursor: pointer; }
